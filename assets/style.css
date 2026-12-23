@@ -1,0 +1,32 @@
+:root{--bg:#0f1133;--card:#171a45;--text:#f4f1ea;--muted:#aeb6dd;--accent:#3ef0c8;--line:#2a2f66}
+body.cargo{--bg:#0a2234;--card:#0f3047;--muted:#a9d6e6;--accent:#ffc43c;--line:#1d4a66}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:780px;margin:0 auto;padding:32px 20px 64px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:28px;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:.02em;text-decoration:none;color:var(--text);font-size:20px}
+.brand span{color:var(--accent)}
+nav a{margin-left:16px;text-decoration:none;color:var(--muted);font-weight:600}
+nav a:hover,nav a[aria-current]{color:var(--accent)}
+h1{font-size:34px;line-height:1.2;margin:0 0 6px}
+h2{font-size:21px;margin:34px 0 8px}
+h3{font-size:17px;margin:22px 0 4px}
+.muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin:18px 0}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:24px}
+.game{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:var(--text)}
+.game img{display:block;width:100%;height:340px;object-fit:cover;object-position:top}
+.game div{padding:16px 18px}
+.game strong{font-size:19px}
+.hero{display:grid;grid-template-columns:1fr 220px;gap:28px;align-items:center}
+.hero img{width:100%;border-radius:22px;border:1px solid var(--line)}
+@media(max-width:640px){.hero{grid-template-columns:1fr}.hero img{max-width:260px;margin:0 auto}}
+.btn{display:inline-block;background:var(--accent);color:#0b0d24;font-weight:800;padding:11px 20px;border-radius:12px;text-decoration:none;margin:8px 10px 0 0}
+.btn.ghost{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+ul{padding-left:22px}
+li{margin:4px 0}
+.lang{border-top:1px solid var(--line);margin-top:44px;padding-top:12px}
+footer{margin-top:48px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:18px}
+.card>h2:first-child{margin-top:0}
